@@ -1,0 +1,39 @@
+.container {
+    margin: auto;
+    height: 50px;
+    text-align: justify;
+}
+
+
+
+.row {
+    background-color: blue;
+}
+
+.body {
+    background-color: aqua;
+}
+
+h1 {
+    color: blue;
+    margin: auto;
+    text-align: center  ;
+}
+
+.navbar {
+    background-color: blue;
+}
+
+.nav-item {
+    color: white;
+}
+
+.nav-row {
+    align-content: center;
+}
+
+.card {
+    margin-left: 2vh;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+}
